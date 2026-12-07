@@ -2,9 +2,9 @@
   "latest": "2.9",
   "min": "2.6",
   "note": "v2.9：断网永远可用；联网比对版本，旧版只提示；导出图带不可见指纹。",
-  "pan": "https://aka.doubaocdn.com/s/vNHYwxJI1s",
+  "pan": "https://aka.doubaocdn.com/s/nL28aKdWhG",
   "date": "2026-12-07",
   "tokenDays": 30,
   "graceDays": 60,
-  "sig": "07d31e801c14d762"
+  "sig": "d5e57c9006482c0d"
 }
