@@ -1,10 +1,10 @@
 {
   "latest": "2.9",
   "min": "2.6",
-  "note": "首个带版本校验的版本：断网永远可用，联网比对版本，旧版只提示，低于下限才停用。",
-  "pan": "",
+  "note": "v2.9：断网永远可用；联网比对版本，旧版只提示；导出图带不可见指纹。",
+  "pan": "https://aka.doubaocdn.com/s/vNHYwxJI1s",
   "date": "2026-12-07",
   "tokenDays": 30,
   "graceDays": 60,
-  "sig": "60fe7c422f22c4f5"
+  "sig": "07d31e801c14d762"
 }
