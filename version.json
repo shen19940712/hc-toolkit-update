@@ -1,14 +1,10 @@
 {
   "latest": "2.9",
   "min": "2.6",
-  "note": "v2.9：断网永远可用；联网比对版本，旧版只提示；导出图带不可见指纹。",
-  "pan": "https://aka.doubaocdn.com/s/x9sFB23CN4",
-  "date": "2026-12-07",
+  "note": "v2.9 正式版：断网永远可用；联网比对版本；导出 DXF / CSV 已修复，工程图中文正常。",
+  "pan": "https://aka.doubaocdn.com/s/rIeOAhoFM2",
+  "date": "2026-12-08",
   "tokenDays": 30,
   "graceDays": 30,
-  "sig": "4ef8e862627d6ba0",
-  "announce": "公告测试：能看到这张卡片，说明客户端已经能接收作者公告。\n正式包发布前，更新和通知都会走这里。",
-  "alevel": "info",
-  "aexp": "2026-12-15",
-  "asig": "93d7ca75e3261554"
+  "sig": "481b33cdf32da9b0"
 }
